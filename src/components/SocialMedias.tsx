@@ -11,7 +11,7 @@ export const SocialMedias: React.FC = () => {
                 <a href="https://www.youtube.com/@prodhypelost" target="_blank">
                     <img src={youtubeLogo} alt="YouTube" />
                 </a>
-                <a href="https://www.instagram.com/hypelostbeats/" target="_blank">
+                <a href="https://www.instagram.com/prodhypelost/" target="_blank">
                     <img src={instagramLogo} alt="Instagram" />
                 </a>
                 <a href="https://www.beatstars.com/hypelost" target="_blank">
