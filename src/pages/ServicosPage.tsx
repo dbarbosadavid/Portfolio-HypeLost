@@ -1,5 +1,6 @@
 import React from "react";
 import "../styles/ServicosPage.css";
+import { Link } from "react-router-dom";
 
 type Pacote = {
     nome: string;
@@ -133,15 +134,15 @@ const ServicosPage: React.FC = () => {
                 <h2>Agenda aberta para novos projetos!</h2>
 
                 <div className="cta">
-                    <a
-                        href="https://ig.me/m/prodhypelost"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="btn primary"
-                    >
+                    <Link to="/contato" className="btn primary">
                         Levar meu som pro próximo nível
-                    </a>
-                    <p className="cta-aviso">Você será redirecionado à DM (Instagram)</p>
+                    </Link>
+                    <p className="cta-aviso">
+                        Ou, se preferir,{" "}
+                        <a href="https://ig.me/m/prodhypelost" target="_blank" rel="noopener noreferrer">
+                            chama na DM do Instagram
+                        </a>
+                    </p>
                 </div>
             </section>
         </>

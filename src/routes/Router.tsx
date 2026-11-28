@@ -8,6 +8,7 @@ import SpotifyProfile from "../pages/SpotifyProfile";
 import ServicosPage from "../pages/ServicosPage";
 import BuyBeatPage from "../pages/BuyBeatPage";
 import ContratarMixMasterPage from "../pages/ContratarMixMasterPage";
+import ContatoPage from "../pages/ContatoPage";
 
 const AppRoutes: React.FC = () => {
   return (
@@ -20,6 +21,7 @@ const AppRoutes: React.FC = () => {
       <Route path="/servicos" element={<ServicosPage />} />
       <Route path="/comprar-beat" element={<BuyBeatPage />} />
       <Route path="/contratar-mix-master" element={<ContratarMixMasterPage />} />
+      <Route path="/contato" element={<ContatoPage />} />
     </RouterRoutes>
   );
 };

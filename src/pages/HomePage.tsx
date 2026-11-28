@@ -1,6 +1,7 @@
 import React from "react";
 import "../styles/HomePage.css";
 import '../styles/ContratarMixMasterPage.css';
+import { Link } from "react-router-dom";
 
 const HomePage: React.FC = () => {
   return (
@@ -15,9 +16,9 @@ const HomePage: React.FC = () => {
           <h1>
             Produção musical, mixagem e masterização para artistas independentes:
             <br />
-            Transformando ideias em sons prontos para lançar.
+            Trap/Rap para artistas que levam o lançamento a sério
             <br />
-            <br />
+            <p>Beat, mixagem e masterização: do zero ao Spotify.</p>
             <p>Agenda aberta para novos projetos!</p>
           </h1>
           
@@ -75,14 +76,9 @@ const HomePage: React.FC = () => {
             </div>
 
             <div>
-              <a href="https://ig.me/m/prodhypelost" 
-                target="_blank" 
-                className="btn secondary">
-                Entrar em contato
-              </a>
-              <p style={{fontSize: '0.75rem', marginTop: '1rem'}}>
-                DM
-              </p>
+              <Link to="/contato" className="btn primary">
+                  Levar meu som pro próximo nível
+              </Link>
             </div>
           </div>
           <i className="fa-solid fa-angle-down fa-bounce"></i>

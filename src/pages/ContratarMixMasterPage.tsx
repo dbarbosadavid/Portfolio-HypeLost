@@ -96,14 +96,15 @@ const ContratarMixMasterPage: React.FC = () => {
                 </p>
 
                 <h2>Agenda aberta para novos projetos!</h2>
-                <a
-                    href="https://ig.me/m/prodhypelost"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn primary"
-                >
+                <Link to="/contato" className="btn primary">
                     Levar meu som pro próximo nível
-                </a>
+                </Link>
+                <p className="cta-aviso">
+                    Ou, se preferir,{" "}
+                    <a href="https://ig.me/m/prodhypelost" target="_blank" rel="noopener noreferrer">
+                        chama na DM do Instagram
+                    </a>
+                </p>
                 <p style={{ fontSize: '0.75rem', marginTop: '1rem' }}>Você será redirecionado à DM (Instagram)</p>
 
                 <h2>Quando entrar em contato, é interessante ter:</h2>

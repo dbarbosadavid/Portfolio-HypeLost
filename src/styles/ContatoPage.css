@@ -1,0 +1,82 @@
+.contato {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 2rem 16px;
+  text-align: center;
+}
+
+.contato-intro {
+  opacity: 0.8;
+  margin-bottom: 2rem;
+}
+
+.contato-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  text-align: left;
+}
+
+.contato-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.contato-form input,
+.contato-form select,
+.contato-form textarea {
+  font: inherit;
+  font-weight: 400;
+  padding: 0.75rem 0.9rem;
+  border-radius: 0.6rem;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.04);
+  color: inherit;
+}
+
+.contato-form select option {
+  color: #111; /* opções legíveis no menu aberto */
+}
+
+.contato-form input:focus,
+.contato-form select:focus,
+.contato-form textarea:focus {
+  outline: none;
+  border-color: #22e6a8; /* mesma cor de destaque dos pacotes */
+}
+
+.contato-form textarea {
+  resize: vertical;
+}
+
+.contato-form button {
+  margin-top: 0.5rem;
+  cursor: pointer;
+}
+
+.contato-form button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+/* Campo armadilha para robôs: fica fora da tela */
+.contato-honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+}
+
+.contato-erro {
+  color: #ff6b6b;
+  font-size: 0.9rem;
+}
+
+.contato-alternativa {
+  margin-top: 2rem;
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
