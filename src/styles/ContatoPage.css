@@ -37,8 +37,13 @@
   color: inherit;
 }
 
+.contato-form select {
+  color-scheme: dark; /* faz o navegador desenhar o menu no modo escuro */
+}
+
 .contato-form select option {
-  color: #111; /* opções legíveis no menu aberto */
+  background: #2b2f38; /* ajuste para a cor de fundo dos seus cards */
+  color: #f2f2f2;
 }
 
 .contato-form input:focus,
