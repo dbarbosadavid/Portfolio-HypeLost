@@ -65,3 +65,74 @@ section h2:last-child {
     margin: -0.25rem;
     text-align: center;
 }
+
+.secao-titulo {
+  margin: 2.5rem 0 1rem;
+  text-align: center;
+}
+
+.pacotes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+  align-items: stretch;
+}
+
+.pacote-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.pacote-card.destaque {
+  border: 2px solid #22e6a8; /* troque pela cor de destaque do seu logo */
+  background: rgba(34, 230, 168, 0.06);
+}
+
+.pacote-badge {
+  position: absolute;
+  top: -0.8rem;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0.2rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: #22e6a8;
+  color: #111;
+}
+
+.pacote-resumo {
+  opacity: 0.75;
+  font-size: 0.9rem;
+}
+
+.pacote-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.pacote-info {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 0.75rem;
+}
+
+.cta {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.cta-aviso {
+  font-size: 0.75rem;
+  margin-top: 1rem;
+}
